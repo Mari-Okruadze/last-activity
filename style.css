@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-align: none;
+}
+body {
+    font-family: Arial, sans-serif;
+    padding: 40px;
+}
+h1 {
+    border: 2px solid rgb(29, 119, 79);
+    background-color: rgb(29, 119, 79);
+    color: aquamarine;
+    border-radius: 2px;
+    padding: 10px;
+    margin-top: 10px;
+}
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.satauri {
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 42px 1;
+    margin: auto;
+}
+.user {
+    border: 1px solid rgb(29, 119, 79);
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 8px;
+}
+
+.click {
+    border-radius: 8px;
+    border: none;
+    background-color:  rgb(207, 50, 77);
+    color: white;
+    transition: 0.03s;
+}
+
+.click:hover {
+    transform: scale(1.05);
+}
